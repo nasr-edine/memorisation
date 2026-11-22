@@ -1,0 +1,60 @@
+{
+  "pour": "aya",
+  "matiere": "allemand",
+  "titre": "La duale Ausbildung - Discours à réciter",
+  "items": [
+    {
+      "id": "phrase-1",
+      "type": "vocabulaire",
+      "titre": "1. Présenter la formation",
+      "texte": "In Deutschland gibt es eine duale Ausbildung.",
+      "exemple": "En Allemagne, il existe une formation professionnelle en alternance.",
+      "mots_cles": [["In Deutschland", "En Allemagne"], ["gibt es", "il existe"], ["eine duale Ausbildung", "une formation en alternance"]]
+    },
+    {
+      "id": "phrase-2",
+      "type": "vocabulaire",
+      "titre": "2. Les deux lieux de formation",
+      "texte": "Die Ausbildung findet im Betrieb und in der Berufsschule statt.",
+      "exemple": "La formation se déroule dans une entreprise et dans une école professionnelle.",
+      "mots_cles": [["die Ausbildung", "la formation"], ["im Betrieb", "dans l'entreprise"], ["in der Berufsschule", "à l'école professionnelle"]]
+    },
+    {
+      "id": "phrase-3",
+      "type": "vocabulaire",
+      "titre": "3. Le rythme de la semaine",
+      "texte": "Die Azubis arbeiten drei Tage pro Woche im Betrieb und gehen ein bis zwei Tage zur Berufsschule.",
+      "exemple": "Les apprentis travaillent trois jours par semaine dans l'entreprise et vont un à deux jours à l'école professionnelle.",
+      "mots_cles": [["die Azubis", "les apprentis"], ["drei Tage pro Woche", "trois jours par semaine"], ["arbeiten", "travaillent"], ["zur Berufsschule gehen", "aller à l'école professionnelle"]]
+    },
+    {
+      "id": "phrase-4",
+      "type": "vocabulaire",
+      "titre": "4. La durée",
+      "texte": "Die Ausbildung dauert zwei bis dreieinhalb Jahre.",
+      "exemple": "La formation dure entre deux et trois ans et demi.",
+      "mots_cles": [["dauert", "dure"], ["zwei bis dreieinhalb Jahre", "deux à trois ans et demi"]]
+    },
+    {
+      "id": "phrase-5",
+      "type": "vocabulaire",
+      "titre": "5. Gagner de l'argent",
+      "texte": "Die Azubis verdienen Geld.",
+      "exemple": "Les apprentis gagnent de l'argent.",
+      "mots_cles": [["verdienen", "gagner"], ["Geld", "de l'argent"]]
+    },
+    {
+      "id": "phrase-6",
+      "type": "vocabulaire",
+      "titre": "6. Les avantages",
+      "texte": "Sie sammeln praktische Erfahrungen und sind gut auf ihr Berufsleben vorbereitet.",
+      "exemple": "Ils acquièrent de l'expérience pratique et sont bien préparés à leur vie professionnelle.",
+      "mots_cles": [["sammeln", "acquérir"], ["praktische Erfahrungen", "de l'expérience pratique"], ["gut vorbereitet", "bien préparés"], ["das Berufsleben", "la vie professionnelle"]]
+    }
+  ],
+  "alertes": [
+    "Apprendre les six phrases dans l'ordre du discours.",
+    "Ne pas passer à la phrase suivante tant que la phrase actuelle n'est pas récitée sans aide.",
+    "À la fin, réciter les six phrases à la suite pour reconstituer l'exposé complet."
+  ]
+}

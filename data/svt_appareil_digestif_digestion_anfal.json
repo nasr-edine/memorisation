@@ -1,0 +1,95 @@
+{
+  "pour": "anfal",
+  "matiere": "svt",
+  "titre": "L'appareil digestif et la digestion",
+  "items": [
+    {
+      "id": "suc-digestif",
+      "type": "definition",
+      "titre": "1. Le suc digestif",
+      "texte": "Un suc digestif est un liquide produit par certains organes du système digestif. La salive en est un exemple.",
+      "exemple": "La salive est présente dans la bouche.",
+      "mots_cles": [["suc digestif", "liquide digestif"], ["exemple", "salive"]]
+    },
+    {
+      "id": "enzyme",
+      "type": "definition",
+      "titre": "2. L'enzyme",
+      "texte": "Une enzyme est une molécule qui aide à découper les grosses molécules des aliments en petites molécules.",
+      "exemple": "L'amylase est une enzyme présente dans la salive.",
+      "mots_cles": [["enzyme", "transforme les grosses molécules"], ["exemple", "amylase"]]
+    },
+    {
+      "id": "nutriment",
+      "type": "definition",
+      "titre": "3. Le nutriment",
+      "texte": "Un nutriment est une petite molécule issue de la digestion, que l'organisme peut absorber et utiliser.",
+      "exemple": "Le glucose est un nutriment utilisé notamment comme source d'énergie.",
+      "mots_cles": [["nutriment", "petite molécule absorbable"], ["rôle", "utilisé par l'organisme"]]
+    },
+    {
+      "id": "tube-digestif",
+      "type": "reperes",
+      "titre": "4. Les organes du tube digestif",
+      "texte": "Dans l'ordre, les aliments passent par : la bouche, l'œsophage, l'estomac, l'intestin grêle, le gros intestin et l'anus.",
+      "exemple": "Bouche → œsophage → estomac → intestin grêle → gros intestin → anus.",
+      "mots_cles": [["ordre", "bouche, œsophage, estomac"], ["suite", "intestin grêle, gros intestin, anus"]]
+    },
+    {
+      "id": "glandes-digestives",
+      "type": "reperes",
+      "titre": "5. Les glandes digestives",
+      "texte": "Les principaux organes et glandes à repérer sur le schéma sont les glandes salivaires, le foie, l'estomac et le pancréas.",
+      "exemple": "Les glandes salivaires produisent la salive.",
+      "mots_cles": [["à légender", "glandes salivaires"], ["à légender", "foie, estomac, pancréas"]]
+    },
+    {
+      "id": "contenus-digestifs",
+      "type": "reperes",
+      "titre": "6. Les contenus à légender",
+      "texte": "Il faut savoir reconnaître et placer les mots : aliment, nutriment et excrément.",
+      "exemple": "Les aliments sont transformés pendant la digestion ; les déchets non digérés sont évacués sous forme d'excréments.",
+      "mots_cles": [["contenus", "aliment"], ["contenus", "nutriment"], ["déchets", "excrément"]]
+    },
+    {
+      "id": "transformation-mecanique",
+      "type": "definition",
+      "titre": "7. La transformation mécanique",
+      "texte": "La transformation mécanique correspond au broyage et au brassage des aliments dans le tube digestif, notamment dans la bouche et l'estomac.",
+      "exemple": "Les dents broient les aliments dans la bouche.",
+      "mots_cles": [["transformation mécanique", "broyage et brassage"], ["lieux", "bouche et estomac"]]
+    },
+    {
+      "id": "transformation-chimique",
+      "type": "definition",
+      "titre": "8. La transformation chimique",
+      "texte": "Les sucs digestifs contiennent des enzymes qui transforment les grosses molécules des aliments en petites molécules : les nutriments.",
+      "exemple": "L'amylase présente dans la salive participe à la digestion de l'amidon.",
+      "mots_cles": [["sucs digestifs", "contiennent des enzymes"], ["enzymes", "transforment les aliments"], ["résultat", "nutriments"]]
+    },
+    {
+      "id": "parcours-digestion",
+      "type": "methode",
+      "titre": "9. Le parcours des aliments",
+      "texte": "Les aliments sont broyés et mélangés aux sucs digestifs. Les nutriments sont absorbés principalement dans l'intestin grêle. Les déchets non digérés sont ensuite évacués par l'anus.",
+      "exemple": "Bouche → estomac → intestin grêle → gros intestin → anus.",
+      "mots_cles": [["début", "broyage et digestion"], ["intestin grêle", "absorption des nutriments"], ["fin", "évacuation des déchets"]]
+    },
+    {
+      "id": "formation-excrements",
+      "type": "propriete",
+      "titre": "10. La formation des excréments",
+      "texte": "Dans le gros intestin, une partie de l'eau est absorbée. Les déchets non digérés deviennent plus solides et forment les excréments.",
+      "exemple": "Les excréments sont évacués par l'anus.",
+      "mots_cles": [["gros intestin", "absorption d'eau"], ["déchets", "deviennent plus solides"], ["sortie", "anus"]]
+    }
+  ],
+  "alertes": [
+    "Ne pas confondre suc digestif, enzyme et nutriment.",
+    "Apprendre dans l'ordre les six éléments du tube digestif : bouche, œsophage, estomac, intestin grêle, gros intestin, anus.",
+    "Transformation mécanique = broyage et brassage.",
+    "Transformation chimique = action des enzymes contenues dans les sucs digestifs.",
+    "Les nutriments sont absorbés principalement dans l'intestin grêle.",
+    "Les excréments sont des déchets non digérés évacués par l'anus."
+  ]
+}

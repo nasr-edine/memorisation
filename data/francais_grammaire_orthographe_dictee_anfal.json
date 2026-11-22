@@ -1,0 +1,104 @@
+{
+  "pour": "anfal",
+  "matiere": "francais",
+  "titre": "Dictée : mots invariables et consonnes doubles",
+  "items": [
+    {
+      "id": "mots-invariables",
+      "type": "definition",
+      "titre": "1. Les mots invariables",
+      "texte": "Un mot invariable ne change jamais de forme : il ne s'accorde pas.",
+      "exemple": "Très, demain, avec.",
+      "mots_cles": [["mot invariable", "ne change jamais de forme"]]
+    },
+    {
+      "id": "conjonctions-coordination",
+      "type": "reperes",
+      "titre": "2. Les conjonctions de coordination",
+      "texte": "La liste à apprendre est : mais, ou, et, donc, or, ni, car. Elles relient des mots ou des propositions de même nature et de même fonction.",
+      "exemple": "Il pleut donc je reste à la maison.",
+      "mots_cles": [["liste", "mais, ou, et, donc, or, ni, car"], ["rôle", "relier"]]
+    },
+    {
+      "id": "conjonctions-subordination",
+      "type": "definition",
+      "titre": "3. Les conjonctions de subordination",
+      "texte": "Elles introduisent une proposition subordonnée.",
+      "exemple": "Que, quand, parce que, lorsque, comme, puisque.",
+      "mots_cles": [["rôle", "introduire une subordonnée"], ["exemples", "que, quand, parce que, lorsque, comme, puisque"]]
+    },
+    {
+      "id": "prepositions",
+      "type": "reperes",
+      "titre": "4. Les prépositions",
+      "texte": "Les prépositions servent à introduire un complément. Liste à connaître : à, dans, par, pour, en, vers, avec, de, sans, sous, sur, chez.",
+      "exemple": "Prépositions composées : à cause de, grâce à, hors de.",
+      "mots_cles": [["liste", "à, dans, par, pour, en, vers"], ["suite", "avec, de, sans, sous, sur, chez"], ["composées", "à cause de, grâce à, hors de"]]
+    },
+    {
+      "id": "adverbes",
+      "type": "definition",
+      "titre": "5. Les adverbes",
+      "texte": "Un adverbe précise un verbe, un adjectif ou un autre adverbe. Il peut généralement être supprimé.",
+      "exemple": "Lieu : ici. Temps : demain. Manière : doucement. Intensité : très. Liaison : cependant.",
+      "mots_cles": [["rôle", "préciser"], ["astuce", "souvent supprimable"], ["catégories", "lieu, temps, manière, intensité, négation, liaison"]]
+    },
+    {
+      "id": "interjections",
+      "type": "definition",
+      "titre": "6. Les interjections",
+      "texte": "Une interjection exprime une émotion spontanée, interpelle quelqu'un ou imite un bruit.",
+      "exemple": "Oh ! Ouille ! Bravo ! Hé ! Allô ! Crac !",
+      "mots_cles": [["rôle", "émotion, interpellation ou bruit"], ["exemples", "Oh, Ouille, Bravo, Hé, Allô, Crac"]]
+    },
+    {
+      "id": "doublement-prononciation",
+      "type": "regle",
+      "titre": "7. Doubler une consonne pour la prononciation",
+      "texte": "Une consonne peut être doublée pour modifier ou préciser la prononciation.",
+      "exemple": "Belle, jette, vienne ; poisson avec ss ; fille avec ill.",
+      "mots_cles": [["e devient è", "belle, jette, vienne"], ["ss", "son [s]"], ["ill", "son [y] ou [j] selon le mot"]]
+    },
+    {
+      "id": "doublement-prefixes-suffixes",
+      "type": "regle",
+      "titre": "8. Doubler avec un préfixe ou un suffixe",
+      "texte": "Certains préfixes ou suffixes entraînent une consonne double.",
+      "exemple": "Immobile, illisible, irréel, barquette.",
+      "mots_cles": [["préfixes", "im-, il-, ir-"], ["exemples", "immobile, illisible, irréel"], ["suffixe", "barquette"]]
+    },
+    {
+      "id": "famille-mots",
+      "type": "methode",
+      "titre": "9. Retrouver une consonne double",
+      "texte": "Pour vérifier l'orthographe d'un mot, on peut chercher un mot de la même famille.",
+      "exemple": "Flotter → flotteur.",
+      "mots_cles": [["méthode", "chercher un mot de la même famille"], ["exemple", "flotter, flotteur"]]
+    },
+    {
+      "id": "homophones-consonnes-doubles",
+      "type": "attention",
+      "titre": "10. Les homophones à distinguer",
+      "texte": "Certains mots se prononcent pareil mais ont un sens et une orthographe différents.",
+      "exemple": "Cane : l'oiseau ; canne : le bâton. Sale : pas propre ; salle : une pièce. Balade : promenade ; ballade : chanson.",
+      "mots_cles": [["cane", "oiseau, un n"], ["canne", "bâton, deux n"], ["sale", "pas propre, un l"], ["salle", "pièce, deux l"], ["balade", "promenade, un l"], ["ballade", "chanson, deux l"]]
+    },
+    {
+      "id": "mots-frequents-doubles",
+      "type": "reperes",
+      "titre": "11. Les mots fréquents à mémoriser",
+      "texte": "Certains mots doivent être appris par cœur car leur orthographe ne se déduit pas facilement d'une règle.",
+      "exemple": "Appeler, battre, donner, grammaire.",
+      "mots_cles": [["mots à mémoriser", "appeler, battre, donner, grammaire"]]
+    }
+  ],
+  "alertes": [
+    "Réciter sans erreur : mais, ou, et, donc, or, ni, car.",
+    "Ne pas confondre les conjonctions de coordination, les conjonctions de subordination et les prépositions.",
+    "Apprendre les prépositions par cœur : à, dans, par, pour, en, vers, avec, de, sans, sous, sur, chez.",
+    "Cane = oiseau ; canne = bâton.",
+    "Sale = pas propre ; salle = pièce.",
+    "Balade = promenade ; ballade = chanson.",
+    "Mémoriser l'orthographe de appeler, battre, donner et grammaire."
+  ]
+}

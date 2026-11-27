@@ -1,0 +1,76 @@
+{
+  "pour": "aya",
+  "matiere": "francais",
+  "titre": "Les degrés d'intensité, comparatifs et superlatifs",
+  "items": [
+    {
+      "id": "intensite-faible",
+      "type": "regle",
+      "titre": "1. Intensité faible",
+      "texte": "Une intensité faible s'exprime avec le mot « peu ».",
+      "exemple": "Cet exercice est peu difficile.",
+      "mots_cles": [["peu", "intensité faible"]]
+    },
+    {
+      "id": "intensite-moyenne",
+      "type": "regle",
+      "titre": "2. Intensité moyenne",
+      "texte": "Une intensité moyenne s'exprime avec le mot « plutôt ».",
+      "exemple": "Cet exercice est plutôt difficile.",
+      "mots_cles": [["plutôt", "intensité moyenne"]]
+    },
+    {
+      "id": "intensite-elevee",
+      "type": "regle",
+      "titre": "3. Intensité élevée",
+      "texte": "Une intensité élevée s'exprime avec le mot « très ».",
+      "exemple": "Cet exercice est très difficile.",
+      "mots_cles": [["très", "intensité élevée"]]
+    },
+    {
+      "id": "comparatif-inferiorite",
+      "type": "regle",
+      "titre": "4. Comparatif d'infériorité",
+      "texte": "Le comparatif d'infériorité se construit avec « moins ... que ».",
+      "exemple": "Léa est moins grande que Sarah.",
+      "mots_cles": [["moins ... que", "infériorité"]]
+    },
+    {
+      "id": "comparatif-egalite",
+      "type": "regle",
+      "titre": "5. Comparatif d'égalité",
+      "texte": "Le comparatif d'égalité se construit avec « aussi ... que ».",
+      "exemple": "Léa est aussi grande que Sarah.",
+      "mots_cles": [["aussi ... que", "égalité"]]
+    },
+    {
+      "id": "comparatif-superiorite",
+      "type": "regle",
+      "titre": "6. Comparatif de supériorité",
+      "texte": "Le comparatif de supériorité se construit avec « plus ... que ».",
+      "exemple": "Léa est plus grande que Sarah.",
+      "mots_cles": [["plus ... que", "supériorité"]]
+    },
+    {
+      "id": "superlatif-superiorite",
+      "type": "regle",
+      "titre": "7. Superlatif de supériorité",
+      "texte": "Le superlatif de supériorité se construit avec « le plus ... de tous ».",
+      "exemple": "Léa est la plus grande de toutes.",
+      "mots_cles": [["le plus ... de tous", "supériorité"]]
+    },
+    {
+      "id": "superlatif-inferiorite",
+      "type": "regle",
+      "titre": "8. Superlatif d'infériorité",
+      "texte": "Le superlatif d'infériorité se construit avec « le moins ... de tous ».",
+      "exemple": "Léa est la moins grande de toutes.",
+      "mots_cles": [["le moins ... de tous", "infériorité"]]
+    }
+  ],
+  "alertes": [
+    "Ne pas confondre comparatif et superlatif.",
+    "Le comparatif compare deux éléments avec « que ».",
+    "Le superlatif exprime un degré extrême dans un groupe."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "pour": "anfal",
+  "matiere": "francais",
+  "titre": "Le passé simple - Les règles essentielles",
+  "items": [
+    {
+      "id": "emplois-passe-simple",
+      "type": "regle",
+      "titre": "1. Les 3 emplois du passé simple",
+      "texte": "Le passé simple exprime des actions de premier plan, achevées et souvent uniques dans un récit.",
+      "exemple": "Soudain, le chevalier entra dans le château.",
+      "mots_cles": [
+        ["premier plan", "fait avancer le récit"],
+        ["achevée", "action terminée"],
+        ["unique", "action qui se produit une fois"]
+      ]
+    },
+    {
+      "id": "auxiliaire-etre",
+      "type": "formule",
+      "titre": "2. Être au passé simple",
+      "texte": "Je fus, tu fus, il fut, nous fûmes, vous fûtes, ils furent.",
+      "exemple": "Nous fûmes surpris par l'orage.",
+      "mots_cles": [
+        ["je fus", "1re personne du singulier"],
+        ["il fut", "3e personne du singulier"],
+        ["nous fûmes", "1re personne du pluriel"],
+        ["ils furent", "3e personne du pluriel"]
+      ]
+    },
+    {
+      "id": "auxiliaire-avoir",
+      "type": "formule",
+      "titre": "3. Avoir au passé simple",
+      "texte": "J'eus, tu eus, il eut, nous eûmes, vous eûtes, ils eurent.",
+      "exemple": "Ils eurent beaucoup de courage.",
+      "mots_cles": [
+        ["j'eus", "1re personne du singulier"],
+        ["il eut", "3e personne du singulier"],
+        ["nous eûmes", "1re personne du pluriel"],
+        ["ils eurent", "3e personne du pluriel"]
+      ]
+    },
+    {
+      "id": "terminaisons-modele-a",
+      "type": "formule",
+      "titre": "4. Modèle en A",
+      "texte": "Les terminaisons sont : -ai, -as, -a, -âmes, -âtes, -èrent.",
+      "exemple": "Chanter : je chantai, tu chantas, il chanta, nous chantâmes, vous chantâtes, ils chantèrent.",
+      "mots_cles": [
+        ["1er groupe", "verbes en -er"],
+        ["aller", "utilise aussi ce modèle"],
+        ["je chantai", "exemple au singulier"],
+        ["ils chantèrent", "exemple au pluriel"]
+      ]
+    },
+    {
+      "id": "terminaisons-modele-i",
+      "type": "formule",
+      "titre": "5. Modèle en I",
+      "texte": "Les terminaisons sont : -is, -is, -it, -îmes, -îtes, -irent.",
+      "exemple": "Finir : je finis, tu finis, il finit, nous finîmes, vous finîtes, ils finirent.",
+      "mots_cles": [
+        ["2e groupe", "verbes en -ir comme finir"],
+        ["3e groupe", "certains verbes comme prendre, mettre et dire"],
+        ["je finis", "exemple au singulier"],
+        ["ils finirent", "exemple au pluriel"]
+      ]
+    },
+    {
+      "id": "terminaisons-modele-u",
+      "type": "formule",
+      "titre": "6. Modèle en U",
+      "texte": "Les terminaisons sont : -us, -us, -ut, -ûmes, -ûtes, -urent.",
+      "exemple": "Vouloir : je voulus, tu voulus, il voulut, nous voulûmes, vous voulûtes, ils voulurent.",
+      "mots_cles": [
+        ["3e groupe", "certains verbes en -oir"],
+        ["boire", "croire, lire, courir, taire et vivre"],
+        ["je voulus", "exemple au singulier"],
+        ["ils voulurent", "exemple au pluriel"]
+      ]
+    },
+    {
+      "id": "terminaisons-modele-in",
+      "type": "formule",
+      "titre": "7. Modèle en IN",
+      "texte": "Les terminaisons sont : -ins, -ins, -int, -înmes, -întes, -inrent.",
+      "exemple": "Venir : je vins, tu vins, il vint, nous vînmes, vous vîntes, ils vinrent.",
+      "mots_cles": [
+        ["venir", "utilise ce modèle"],
+        ["tenir", "utilise aussi ce modèle"],
+        ["je vins", "exemple au singulier"],
+        ["ils vinrent", "exemple au pluriel"]
+      ]
+    },
+    {
+      "id": "pieges-orthographiques",
+      "type": "attention",
+      "titre": "8. Les 3 pièges orthographiques",
+      "texte": "Au passé simple, nous et vous prennent un accent circonflexe sur la terminaison. Les verbes en -cer prennent ç devant a. Les verbes en -ger gardent un e devant a.",
+      "exemple": "Nous chantâmes ; je lançai ; je mangeai.",
+      "mots_cles": [
+        ["accent circonflexe", "nous et vous"],
+        ["cédille ç", "devant a pour garder le son [s]"],
+        ["verbes en -ger", "on garde le e devant a"]
+      ]
+    }
+  ],
+  "alertes": [
+    "Apprendre les six formes de être et avoir par cœur.",
+    "Mémoriser les quatre séries de terminaisons dans l'ordre : A, I, U, IN.",
+    "Ne pas oublier l'accent circonflexe avec nous et vous.",
+    "Attention : les terminaisons ne suffisent pas toujours à retrouver le radical du verbe."
+  ]
+}

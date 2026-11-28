@@ -1,0 +1,109 @@
+{
+  "pour": "anfal",
+  "matiere": "svt",
+  "titre": "Appareil digestif et absorption intestinale",
+  "items": [
+    {
+      "id": "suc-digestif",
+      "type": "definition",
+      "titre": "1. Le suc digestif",
+      "texte": "Un suc digestif est un liquide produit dans certains organes digestifs, comme la salive.",
+      "exemple": "La salive est un suc digestif.",
+      "mots_cles": [["suc digestif", "liquide digestif"], ["salive", "exemple"]]
+    },
+    {
+      "id": "enzyme-digestive",
+      "type": "definition",
+      "titre": "2. L'enzyme digestive",
+      "texte": "Une enzyme digestive est une molécule qui découpe les grosses molécules alimentaires.",
+      "exemple": "L'amylase est une enzyme présente dans la salive.",
+      "mots_cles": [["enzyme", "molécule"], ["amylase", "exemple"]]
+    },
+    {
+      "id": "nutriment",
+      "type": "definition",
+      "titre": "3. Le nutriment",
+      "texte": "Un nutriment est une petite molécule issue de la digestion, utilisable par l'organisme.",
+      "exemple": "Le glucose est un nutriment.",
+      "mots_cles": [["nutriment", "petite molécule"], ["digestion", "origine"]]
+    },
+    {
+      "id": "trajet-tube-digestif",
+      "type": "reperes",
+      "titre": "4. Le trajet des aliments",
+      "texte": "Bouche → œsophage → estomac → intestin grêle → gros intestin → anus.",
+      "exemple": "Les aliments suivent ce trajet dans le tube digestif.",
+      "mots_cles": [["tube digestif", "trajet des aliments"], ["intestin grêle", "après l'estomac"], ["anus", "sortie"]]
+    },
+    {
+      "id": "organes-digestifs",
+      "type": "reperes",
+      "titre": "5. Les organes qui produisent les sucs",
+      "texte": "Les glandes salivaires, le foie et le pancréas produisent des sucs digestifs ; l'estomac en sécrète également.",
+      "exemple": "Les glandes salivaires produisent la salive.",
+      "mots_cles": [["glandes salivaires", "salive"], ["foie", "suc digestif"], ["pancréas", "suc digestif"], ["estomac", "suc gastrique"]]
+    },
+    {
+      "id": "transformation-aliments",
+      "type": "methode",
+      "titre": "6. Ce que deviennent les aliments",
+      "texte": "Les aliments sont transformés en nutriments ; les déchets non digérés deviennent des excréments.",
+      "exemple": "Les nutriments sont absorbés dans l'intestin grêle.",
+      "mots_cles": [["aliment", "avant digestion"], ["nutriment", "produit de la digestion"], ["excrément", "déchet"]]
+    },
+    {
+      "id": "transformation-mecanique",
+      "type": "definition",
+      "titre": "7. La transformation mécanique",
+      "texte": "La transformation mécanique correspond au broyage et au brassage des aliments.",
+      "exemple": "Les dents broient les aliments dans la bouche.",
+      "mots_cles": [["mécanique", "broyage et brassage"], ["bouche", "mastication"], ["estomac", "brassage"]]
+    },
+    {
+      "id": "transformation-chimique",
+      "type": "definition",
+      "titre": "8. La transformation chimique",
+      "texte": "Les enzymes des sucs digestifs découpent les grosses molécules alimentaires en nutriments.",
+      "exemple": "L'amylase de la salive participe à la digestion de l'amidon.",
+      "mots_cles": [["chimique", "action des enzymes"], ["sucs digestifs", "contiennent des enzymes"], ["nutriments", "résultat"]]
+    },
+    {
+      "id": "absorption-intestinale",
+      "type": "definition",
+      "titre": "9. L'absorption intestinale",
+      "texte": "Dans l'intestin grêle, les nutriments traversent la paroi et passent dans le sang.",
+      "exemple": "Le sang transporte ensuite les nutriments dans tout le corps.",
+      "mots_cles": [["intestin grêle", "lieu d'absorption"], ["sang", "transport"], ["nutriments", "éléments absorbés"]]
+    },
+    {
+      "id": "villosites-intestinales",
+      "type": "propriete",
+      "titre": "10. Une surface d'échange vaste",
+      "texte": "Les nombreuses villosités augmentent la surface d'échange de l'intestin grêle.",
+      "exemple": "Les villosités sont des replis de la paroi intestinale.",
+      "mots_cles": [["villosités", "replis"], ["vaste", "grande surface"]]
+    },
+    {
+      "id": "paroi-intestinale-fine",
+      "type": "propriete",
+      "titre": "11. Une paroi très fine",
+      "texte": "La paroi de l'intestin grêle mesure environ 0,1 mm d'épaisseur.",
+      "exemple": "Sa faible épaisseur facilite le passage des nutriments.",
+      "mots_cles": [["0,1 mm", "épaisseur"], ["fine", "passage des nutriments"]]
+    },
+    {
+      "id": "capillaires-sanguins",
+      "type": "propriete",
+      "titre": "12. Une paroi riche en sang",
+      "texte": "La paroi de l'intestin grêle contient de nombreux capillaires sanguins.",
+      "exemple": "Les capillaires récupèrent les nutriments passés dans le sang.",
+      "mots_cles": [["capillaires sanguins", "petits vaisseaux"], ["riche en sang", "transport des nutriments"]]
+    }
+  ],
+  "alertes": [
+    "Connaître par cœur le trajet des six organes du tube digestif.",
+    "Ne pas confondre transformation mécanique et transformation chimique.",
+    "Retenir les trois caractéristiques de l'intestin grêle : vaste, fine et riche en sang.",
+    "L'absorption des nutriments se fait principalement dans l'intestin grêle."
+  ]
+}

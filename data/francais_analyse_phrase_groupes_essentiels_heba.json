@@ -1,0 +1,60 @@
+{
+  "pour": "heba",
+  "matiere": "francais",
+  "titre": "Analyser une phrase : groupe sujet et groupe verbal",
+  "items": [
+    {
+      "id": "groupe-sujet",
+      "type": "definition",
+      "titre": "1. Le groupe sujet (GS)",
+      "texte": "Le sujet indique de qui ou de quoi on parle. Pour le trouver, on peut poser la question « Qui est-ce qui ? » ou utiliser « C'est ... qui ». Le sujet commande l'accord du verbe.",
+      "exemple": "Le petit chat dort. → C'est le petit chat qui dort. Le GS est « Le petit chat ».",
+      "mots_cles": [
+        ["GS", "groupe sujet"],
+        ["question", "Qui est-ce qui ?"],
+        ["accord", "le sujet commande le verbe"]
+      ]
+    },
+    {
+      "id": "nature-groupe-sujet",
+      "type": "regle",
+      "titre": "2. Ce qui peut être sujet",
+      "texte": "Le sujet peut être un groupe nominal, un nom propre, un pronom personnel ou un verbe à l'infinitif.",
+      "exemple": "Les enfants jouent. → groupe nominal ; Léa chante. → nom propre ; Elle rit. → pronom ; Lire est agréable. → infinitif.",
+      "mots_cles": [
+        ["groupe nominal", "les enfants"],
+        ["nom propre", "Léa"],
+        ["pronom", "elle"],
+        ["infinitif", "lire"]
+      ]
+    },
+    {
+      "id": "groupe-verbal",
+      "type": "definition",
+      "titre": "3. Le groupe verbal (GV)",
+      "texte": "Le groupe verbal dit ce que fait le sujet ou dans quel état il se trouve. Il contient obligatoirement un verbe conjugué.",
+      "exemple": "Le petit chat dort. → GV : « dort ».",
+      "mots_cles": [
+        ["GV", "groupe verbal"],
+        ["rôle", "ce qu'on dit du sujet"],
+        ["élément obligatoire", "verbe conjugué"]
+      ]
+    },
+    {
+      "id": "trouver-verbe",
+      "type": "methode",
+      "titre": "4. Trouver le verbe",
+      "texte": "Pour repérer le verbe conjugué, transforme la phrase à la forme négative en ajoutant « ne ... pas » autour du verbe.",
+      "exemple": "Léa chante. → Léa ne chante pas. Le verbe est « chante ».",
+      "mots_cles": [
+        ["méthode", "ne ... pas"],
+        ["verbe", "encadré par la négation"]
+      ]
+    }
+  ],
+  "alertes": [
+    "Le sujet commande l'accord du verbe.",
+    "Le verbe conjugué est indispensable dans le groupe verbal.",
+    "Attention : le groupe complément n'est pas toujours supprimable ou déplaçable. Il existe aussi des compléments essentiels. Pour commencer, Heba se concentre sur le GS et le verbe."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "pour": "aya",
+  "matiere": "mathematiques",
+  "titre": "Nombres relatifs : additions et soustractions",
+  "items": [
+    {
+      "id": "addition-meme-signe",
+      "type": "regle",
+      "titre": "1. Addition : mêmes signes",
+      "texte": "On garde le signe commun et on additionne les distances à zéro.",
+      "exemple": "(-210) + (-35) = -245 ; (+2,05) + (+3,006) = +5,056",
+      "mots_cles": [
+        ["même signe", "on additionne"],
+        ["signe commun", "on le conserve"]
+      ]
+    },
+    {
+      "id": "addition-signes-differents",
+      "type": "regle",
+      "titre": "2. Addition : signes différents",
+      "texte": "On soustrait les distances à zéro et on garde le signe du nombre qui a la plus grande distance à zéro.",
+      "exemple": "(-45) + (+12) = -33 ; (-180) + (+3000) = +2820",
+      "mots_cles": [
+        ["signes différents", "on soustrait"],
+        ["plus grande distance", "elle donne le signe"]
+      ]
+    },
+    {
+      "id": "soustraction-oppose",
+      "type": "formule",
+      "titre": "3. Soustraction : ajouter l'opposé",
+      "texte": "Soustraire un nombre revient à ajouter son opposé. On transforme d'abord la soustraction en addition, puis on applique les règles précédentes.",
+      "exemple": "a - b = a + (-b) ; (-7) - (+2) = (-7) + (-2) = -9",
+      "mots_cles": [
+        ["soustraire", "ajouter l'opposé"],
+        ["opposé", "on change le signe"]
+      ]
+    },
+    {
+      "id": "enchaînement-calculs",
+      "type": "methode",
+      "titre": "4. Enchaîner plusieurs calculs",
+      "texte": "Respecter les parenthèses en premier. Sans parenthèses, calculer de gauche à droite. Pour simplifier, on peut transformer les soustractions en additions de nombres opposés, puis regrouper les positifs et les négatifs.",
+      "exemple": "5 - 8 + 3 = 5 + (-8) + 3 = (5 + 3) - 8 = 0",
+      "mots_cles": [
+        ["parenthèses", "en premier"],
+        ["sans parenthèses", "de gauche à droite"],
+        ["regroupement", "positifs et négatifs"]
+      ]
+    }
+  ],
+  "alertes": [
+    "Ne pas confondre le signe du nombre et l'opération : +(-3) reste une addition.",
+    "Pour une soustraction, changer le signe du deuxième nombre avant de calculer.",
+    "Avec des signes différents, ne jamais additionner les distances à zéro."
+  ]
+}

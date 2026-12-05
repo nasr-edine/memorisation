@@ -1,0 +1,98 @@
+{
+  "pour": "aya",
+  "matiere": "physique_chimie",
+  "titre": "Les ions : définitions, tests et pH",
+  "items": [
+    {
+      "id": "definition-ion",
+      "type": "definition",
+      "titre": "1. Qu'est-ce qu'un ion ?",
+      "texte": "Un ion est un atome ou un groupe d'atomes qui a gagné ou perdu un ou plusieurs électrons. Il possède une charge électrique, contrairement à un atome neutre.",
+      "exemple": "Un atome de sodium qui perd un électron devient Na⁺.",
+      "mots_cles": [
+        ["ion", "atome ou groupe d'atomes chargé"],
+        ["électrons", "gagnés ou perdus"],
+        ["atome", "neutre"]
+      ]
+    },
+    {
+      "id": "cation-anion",
+      "type": "comparaison",
+      "titre": "2. Cation (+) et anion (-)",
+      "texte": "CATION (+) : il a perdu un ou plusieurs électrons. ANION (-) : il a gagné un ou plusieurs électrons. Astuce : perdre des électrons rend positif ; en gagner rend négatif.",
+      "exemple": "Na⁺ et Mg²⁺ sont des cations. Cl⁻ et SO₄²⁻ sont des anions.",
+      "mots_cles": [
+        ["cation", "perte d'électrons, charge positive"],
+        ["anion", "gain d'électrons, charge négative"]
+      ]
+    },
+    {
+      "id": "atome-ion",
+      "type": "regle",
+      "titre": "3. Atome et ion : quelle différence ?",
+      "texte": "Un atome neutre possède autant de protons que d'électrons. Un ion conserve le même nombre de protons, mais son nombre d'électrons change.",
+      "exemple": "Un atome de magnésium devient Mg²⁺ en perdant 2 électrons.",
+      "mots_cles": [
+        ["atome neutre", "autant de protons que d'électrons"],
+        ["ion", "nombre d'électrons modifié"],
+        ["protons", "nombre conservé"]
+      ]
+    },
+    {
+      "id": "lire-formule-ion",
+      "type": "methode",
+      "titre": "4. Lire la formule d'un ion",
+      "texte": "L'exposant en haut à droite indique la charge électrique. Le signe indique si elle est positive ou négative ; le chiffre indique sa valeur.",
+      "exemple": "Mg²⁺ : charge +2, donc perte de 2 électrons. SO₄²⁻ : groupe d'atomes portant une charge globale -2.",
+      "mots_cles": [
+        ["exposant +", "charge positive"],
+        ["exposant -", "charge négative"],
+        ["chiffre", "valeur de la charge"]
+      ]
+    },
+    {
+      "id": "test-soude",
+      "type": "reperes",
+      "titre": "5. Test à la soude : reconnaître les ions métalliques",
+      "texte": "La soude permet d'identifier certains ions grâce à la couleur du précipité obtenu.",
+      "exemple": "Fe²⁺ : vert ; Fe³⁺ : rouille ; Cu²⁺ : bleu ; Zn²⁺ et Al³⁺ : blanc.",
+      "mots_cles": [
+        ["Fe²⁺", "vert"],
+        ["Fe³⁺", "rouille"],
+        ["Cu²⁺", "bleu"],
+        ["Zn²⁺ et Al³⁺", "blanc"]
+      ]
+    },
+    {
+      "id": "test-nitrate-argent",
+      "type": "reperes",
+      "titre": "6. Test au nitrate d'argent",
+      "texte": "Le nitrate d'argent permet de détecter les ions chlorure Cl⁻. Il forme un précipité blanc qui noircit à la lumière.",
+      "exemple": "Présence de Cl⁻ → précipité blanc qui noircit à la lumière.",
+      "mots_cles": [
+        ["réactif", "nitrate d'argent"],
+        ["ion détecté", "chlorure Cl⁻"],
+        ["résultat", "blanc puis noircit à la lumière"]
+      ]
+    },
+    {
+      "id": "ph-et-ions",
+      "type": "regle",
+      "titre": "7. pH : acide, neutre ou basique",
+      "texte": "Le pH dépend de la proportion des ions H⁺ et HO⁻. Acide : plus de H⁺. Neutre : autant de H⁺ que de HO⁻. Basique : plus de HO⁻.",
+      "exemple": "pH = 3 : acide ; pH = 7 : neutre ; pH = 10 : basique.",
+      "mots_cles": [
+        ["pH inférieur à 7", "acide, plus de H⁺"],
+        ["pH égal à 7", "neutre, autant de H⁺ que de HO⁻"],
+        ["pH supérieur à 7", "basique, plus de HO⁻"]
+      ]
+    }
+  ],
+  "alertes": [
+    "Cation = positif = perte d'électrons.",
+    "Anion = négatif = gain d'électrons.",
+    "Ne pas confondre Fe²⁺ (vert) et Fe³⁺ (rouille).",
+    "Le précipité blanc au nitrate d'argent révèle les ions chlorure Cl⁻.",
+    "Un pH inférieur à 7 est acide ; supérieur à 7 est basique."
+  ]
+}

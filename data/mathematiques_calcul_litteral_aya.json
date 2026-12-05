@@ -1,0 +1,74 @@
+{
+  "pour": "aya",
+  "matiere": "mathematiques",
+  "titre": "Calcul littéral : les 5 réflexes essentiels",
+  "items": [
+    {
+      "id": "expression-litterale",
+      "type": "definition",
+      "titre": "1. Expression littérale",
+      "texte": "Une expression littérale est un calcul contenant des lettres qui représentent des nombres. On supprime le signe × devant une lettre ou une parenthèse, mais pas entre deux nombres. Une lettre multipliée par elle-même donne son carré.",
+      "exemple": "3 × x = 3x ; a × b = ab ; 3 × (x + 1) = 3(x + 1) ; x × x = x².",
+      "mots_cles": [
+        ["expression littérale", "calcul avec des lettres"],
+        ["multiplication", "signe × souvent supprimé"],
+        ["carré", "x × x = x²"]
+      ]
+    },
+    {
+      "id": "reduire-expression",
+      "type": "methode",
+      "titre": "2. Réduire une expression",
+      "texte": "Réduire consiste à regrouper uniquement les termes de même famille : mêmes lettres et mêmes puissances. On additionne ou soustrait leurs coefficients.",
+      "exemple": "5x + 3x = 8x ; 4x² - x² = 3x². En revanche, 3x + 5 et 2x² + 3x ne se réduisent pas.",
+      "mots_cles": [
+        ["réduire", "regrouper les termes semblables"],
+        ["même famille", "mêmes lettres et puissances"],
+        ["interdit", "mélanger x et x²"]
+      ]
+    },
+    {
+      "id": "calculer-valeur",
+      "type": "methode",
+      "titre": "3. Calculer une valeur",
+      "texte": "Remplacer chaque lettre par le nombre donné, remettre les multiplications cachées et mettre les nombres négatifs entre parenthèses. Respecter les priorités : parenthèses, puissances, multiplications, additions et soustractions.",
+      "exemple": "Pour x = -2 : x² = (-2)² = 4. Attention : -2² = -4.",
+      "mots_cles": [
+        ["substitution", "remplacer la lettre"],
+        ["nombre négatif", "mettre entre parenthèses"],
+        ["priorités", "parenthèses puis puissances puis multiplications puis additions et soustractions"]
+      ]
+    },
+    {
+      "id": "traduire-en-expression",
+      "type": "methode",
+      "titre": "4. Traduire en expression littérale",
+      "texte": "Traduire une phrase ou une figure avec x : le double = 2x ; le carré = x² ; augmenté de = + ; diminué de = -. Pour un périmètre, additionner tous les côtés puis réduire.",
+      "exemple": "Rectangle de côtés x et x + 5 : P = 2x + 2(x + 5) = 4x + 10.",
+      "mots_cles": [
+        ["double", "2x"],
+        ["carré", "x²"],
+        ["périmètre", "additionner tous les côtés"]
+      ]
+    },
+    {
+      "id": "developper-distributivite",
+      "type": "formule",
+      "titre": "5. Développer : distributivité",
+      "texte": "Développer consiste à supprimer les parenthèses en multipliant le facteur extérieur par chacun des termes à l'intérieur. Attention aux signes.",
+      "exemple": "k(a + b) = ka + kb ; 3(x + 4) = 3x + 12 ; -2(x - 5) = -2x + 10.",
+      "mots_cles": [
+        ["développer", "supprimer les parenthèses"],
+        ["distributivité", "multiplier chaque terme"],
+        ["signes", "moins × moins = plus"]
+      ]
+    }
+  ],
+  "alertes": [
+    "On ne réduit jamais 3x + 5 en 8x.",
+    "x et x² sont deux termes de familles différentes.",
+    "Pour remplacer x par un nombre négatif, toujours utiliser des parenthèses.",
+    "Ne pas confondre x² et 2x : le carré de x n'est pas le double de x.",
+    "Dans la distributivité, ne pas oublier de multiplier tous les termes de la parenthèse."
+  ]
+}
